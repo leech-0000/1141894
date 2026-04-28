@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-Hant">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>大甲嘉家樂肉丸 | 傳承半世紀的在地美味</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Be+Vietnam+Pro:wght@400;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#eee7e1",
+                        "on-primary": "#ffffff",
+                        "inverse-surface": "#33302c",
+                        "surface-variant": "#e8e1dc",
+                        "background": "#fff8f3",
+                        "primary-fixed-dim": "#ffb4a6",
+                        "primary": "#922212",
+                        "secondary-container": "#fed3c7",
+                        "secondary": "#77574d",
+                        "surface": "#fff8f3",
+                        "on-surface": "#1e1b18",
+                        "error-container": "#ffdad6",
+                        "surface-container-highest": "#e8e1dc",
+                        "tertiary": "#4e4c45",
+                        "primary-container": "#b33a27",
+                        "outline-variant": "#e0bfb9",
+                        "inverse-primary": "#ffb4a6",
+                        "surface-dim": "#e0d9d3",
+                        "primary-fixed": "#ffdad4",
+                        "tertiary-container": "#66645c",
+                        "on-tertiary-container": "#e5e1d8",
+                        "on-error": "#ffffff",
+                        "on-surface-variant": "#58413d",
+                        "surface-bright": "#fff8f3",
+                        "on-primary-fixed": "#3f0300",
+                        "secondary-fixed": "#ffdbd0",
+                        "surface-tint": "#ab3422",
+                        "on-secondary-fixed": "#2c160e",
+                        "error": "#ba1a1a",
+                        "on-secondary-container": "#795950",
+                        "surface-container-low": "#faf2ec",
+                        "on-tertiary-fixed-variant": "#484740",
+                        "on-secondary": "#ffffff",
+                        "inverse-on-surface": "#f7efea",
+                        "surface-container": "#f4ece7",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed-dim": "#e7bdb1",
+                        "on-tertiary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-background": "#1e1b18",
+                        "on-primary-container": "#ffd9d3",
+                        "tertiary-fixed-dim": "#cac6bd",
+                        "outline": "#8c716c",
+                        "on-secondary-fixed-variant": "#5d4037",
+                        "on-primary-fixed-variant": "#8a1c0d",
+                        "tertiary-fixed": "#e6e2d8",
+                        "on-tertiary-fixed": "#1c1c16"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "64px",
+                        "gutter": "16px",
+                        "sm": "12px",
+                        "base": "8px",
+                        "xs": "4px",
+                        "margin": "20px",
+                        "md": "24px",
+                        "lg": "40px"
+                    },
+                    "fontFamily": {
+                        "caption": ["Be Vietnam Pro"],
+                        "headline-sm": ["Noto Serif"],
+                        "label-md": ["Be Vietnam Pro"],
+                        "headline-md": ["Noto Serif"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "display-lg": ["Noto Serif"],
+                        "body-md": ["Be Vietnam Pro"]
+                    },
+                    "fontSize": {
+                        "caption": ["12px", { "lineHeight": "16px", "fontWeight": "400" }],
+                        "headline-sm": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .signature-seal {
+            background-image: radial-gradient(circle at center, transparent 65%, rgba(146, 34, 18, 0.1) 100%);
+            border: 2px dashed #922212;
+        }
+    </style>
+</head>
+
+<body class="bg-surface font-body-md text-on-surface">
+    <!-- TopAppBar Shell -->
+    <header
+        class="fixed top-0 w-full z-50 bg-[#FDFBF7] dark:bg-stone-950 border-b border-stone-200/60 dark:border-stone-800/60 shadow-sm dark:shadow-none">
+        <div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+            <div class="text-2xl font-black font-serif text-[#B33A27] dark:text-red-500 tracking-tight">大甲嘉家樂肉丸</div>
+            <nav class="hidden md:flex items-center space-x-8 font-serif">
+                <a class="text-[#B33A27] dark:text-red-400 border-b-2 border-[#B33A27] dark:border-red-400 font-bold pb-1"
+                    href="#">首頁</a>
+                <a class="text-stone-600 dark:text-stone-400 font-medium transition-colors hover:text-[#B33A27] dark:hover:text-red-400"
+                    href="#menu">菜單</a>
+                <a class="text-stone-600 dark:text-stone-400 font-medium transition-colors hover:text-[#B33A27] dark:hover:text-red-400"
+                    href="#specialties">特色料理</a>
+                <a class="text-stone-600 dark:text-stone-400 font-medium transition-colors hover:text-[#B33A27] dark:hover:text-red-400"
+                    href="#location">店鋪資訊</a>
+            </nav>
+            <button
+                class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-md transition-transform active:scale-95">立即訂購</button>
+        </div>
+    </header>
+    <main class="pt-20">
+        <!-- Hero Section -->
+        <section class="relative h-[819px] flex items-center overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img alt="Traditional Taiwanese Eatery" class="w-full h-full object-cover"
+                    data-alt="Close-up of a steaming hot Taiwanese meatball with translucent skin and savory sauce in a rustic ceramic bowl with warm ambient lighting"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjrGbV1g0uXVLxp_Hu1Qp7XPY4RPM_OPoVchwFstnOTOMNFpf7TVttSUZmo4rCV742fIK5uG33SAa901FoLnKb_X1EXbn7C4MomG9aYSjHI-DvjiGusWGVY2doEj1FlRnJpXUkit3E04W7lWeBVga4fe76Xmro5KEiS5oYAJ2yN3qYEgntSNOWeA48e1Zef3415_woCH1HxkCrudpIUAXDJBjYS5cmkkPSgfIV-egNX2-AbXvM1CI15VBfvyRaWsuHbnp20BDtmt8" />
+                <div class="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-transparent"></div>
+            </div>
+            <div class="container mx-auto px-margin relative z-10">
+                <div class="max-w-2xl">
+                    <span
+                        class="inline-block bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label-md mb-md">始於
+                        1970 年的在地好味道</span>
+                    <h1 class="font-display-lg text-display-lg text-primary mb-md leading-tight">大甲嘉家樂肉丸<br />傳承半世紀的在地美味
+                    </h1>
+                    <p class="font-body-lg text-body-lg text-on-surface-variant mb-lg leading-relaxed">
+                        自 1970 年起，我們每天早晨堅持手工現做，選用在地新鮮食材，傳承家族秘方，只為呈現最道地的古早味。
+                    </p>
+                    <div class="flex gap-4">
+                        <button
+                            class="bg-primary text-on-primary px-8 py-4 rounded-xl font-label-md shadow-lg flex items-center gap-2">
+                            <span class="material-symbols-outlined">restaurant_menu</span>
+                            查看完整菜單
+                        </button>
+                        <button
+                            class="border-2 border-secondary text-secondary px-8 py-4 rounded-xl font-label-md hover:bg-surface-container-high transition-colors">
+                            品牌故事
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Specialties Section: Bento Grid -->
+        <section class="py-xl bg-surface-container-low" id="specialties">
+            <div class="container mx-auto px-margin">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-lg gap-sm">
+                    <div>
+                        <h2 class="font-headline-md text-headline-md text-on-surface mb-xs">主廚推薦</h2>
+                        <p class="font-body-md text-body-md text-on-surface-variant">大甲嘉家樂美食傳承的核心。</p>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-6 h-auto md:h-[600px]">
+                    <div
+                        class="md:col-span-8 bg-surface-container-lowest rounded-xl p-lg border border-outline-variant/30 flex flex-col md:flex-row gap-lg relative overflow-hidden shadow-sm">
+                        <div class="flex-1 flex flex-col justify-center z-10">
+                            <div
+                                class="signature-seal w-16 h-16 rounded-full flex items-center justify-center text-primary font-bold mb-md">
+                                <span class="text-caption leading-none text-center">推薦<br />TOP</span>
+                            </div>
+                            <h3 class="font-headline-md text-headline-md text-primary mb-sm">招牌肉丸</h3>
+                            <p class="font-body-md text-body-md text-on-surface-variant mb-md leading-relaxed">
+                                我們的肉丸以獨特的「雙重口感」外皮聞名——油炸後外皮Q彈帶脆，內層綿密。包裹著鮮嫩多汁的豬肉塊與脆爽竹筍，最後淋上家族秘傳的粉紅甜醬與鹹香醬油膏。
+                            </p>
+                            <ul class="space-y-sm font-label-md text-secondary">
+                                <li class="flex items-center gap-2"><span
+                                        class="material-symbols-outlined text-sm">check_circle</span> 傳統手工揉製粉漿外皮</li>
+                                <li class="flex items-center gap-2"><span
+                                        class="material-symbols-outlined text-sm">check_circle</span> 嚴選在地溫體豬後腿肉</li>
+                                <li class="flex items-center gap-2"><span
+                                        class="material-symbols-outlined text-sm">check_circle</span> 獨家黃金比例五香調味</li>
+                            </ul>
+                        </div>
+                        <div class="flex-1 rounded-xl overflow-hidden min-h-[300px]">
+                            <img alt="招牌肉丸" class="w-full h-full object-cover"
+                                data-alt="Artistic high-angle shot of a Taiwanese fried meatball cut open to reveal bamboo shoots and pork, with a drizzle of white and red sauce"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6KwG6RqQeGQeB60YQiVO_EJDVSTYHGhWWdAS_GUBr1kfH3-BUFwsc88q8e9gtfqHTiNznJ5fB3XiBiHju-Rz1TVV4Kp8FPvxFHhuUtOOcrlhCqSiW4fmVicfWU17lYxASzQ7_NiRdRWlLKRlRArr89ieCTJlQ6D2_aBCAOfdNM8yS4qUdEmKmj_Np-IU2norwQ5lYZ8SZql1QtaMEl8oBx9hD2Nps0_FLKi_2TLIPAB4B2sLiOzNDr0ciGPT7zRsv9d5gBpcu2NA" />
+                        </div>
+                    </div>
+                    <div
+                        class="md:col-span-4 bg-primary text-on-primary-container rounded-xl p-lg flex flex-col justify-between shadow-lg">
+                        <div>
+                            <span class="material-symbols-outlined text-4xl mb-md">soup_kitchen</span>
+                            <h3 class="font-headline-sm text-headline-sm text-white mb-sm">苦瓜排骨湯</h3>
+                            <p class="font-body-md text-on-primary-fixed-variant leading-relaxed">
+                                完美絕配。我們的湯底經過 6 小時細火慢熬，清甜甘口，正能平衡招牌肉丸的濃郁滋味。
+                            </p>
+                        </div>
+                        <div class="mt-lg">
+                            <img alt="招牌湯品" class="w-full h-40 object-cover rounded-lg"
+                                data-alt="Clear herbal soup with pork ribs and bitter gourd in a white porcelain bowl with steam rising"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEkbnY9BcZo7HwMuUacAGWhF7RNm8HecEuOyBjfVlVYHDYih9Iqk7LRGtth2CjHdRoDl46xYMXKgCAoJ2h0GkL7kIQlOi379YANQA7eJnAgHGWzzAyXIqBNDabrD6SVWj81yVfxg5waOLbxIeW93vF3kOW1uKti8_1M-juYJKCXLP4XGOeD407A91v9fsSyilqvzPVFqauZ9OGqKSkEET8X3_9q_GSC-7RnfFvISnNT9TfdIlVBBQNk6h8Jk4cZkS3dGwhkaCG8m0" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Menu Section -->
+        <section class="py-xl" id="menu">
+            <div class="container mx-auto px-margin">
+                <div class="text-center mb-xl">
+                    <h2 class="font-headline-md text-headline-md text-on-surface">傳統菜單</h2>
+                    <div class="w-16 h-1 bg-primary mx-auto mt-sm"></div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-md">
+                    <!-- Menu Item 1 -->
+                    <div
+                        class="bg-surface rounded-xl border border-outline-variant/30 overflow-hidden shadow-sm hover:shadow-md transition-shadow group">
+                        <div class="h-48 overflow-hidden">
+                            <img alt="大甲肉丸"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                data-alt="Professional studio shot of a Taiwanese meatball on a dark stone plate with garnishes of cilantro"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEt1WxZyaGoeaOZ_bBC3P8fgk9rXRypgCspNYpeBEyWKWPJgqIRXNSi5USvhZzLj32WEItAp5rjjKz26rUjeuPZ8twjbN_rjyG_8s6ZHV-6rgB4XAaxxtmGU4msLJmPAb2u-m9lqVOkq7SnkGzjrZxybDJEKn5wyLHf33DNWb8H1-MkWZQGQrDDDj2au4150tN_7calAkUjeyoLXrjkJ3TxKeLXqx_LEVxI4gdyMefdB3fzbe7VKQh7cxGr-Zs2AFJ5XQNWwnixg0" />
+                        </div>
+                        <div class="p-md">
+                            <div class="flex justify-between items-start mb-xs">
+                                <h4 class="font-headline-sm text-lg">招牌肉丸</h4>
+                                <span class="text-primary font-bold">$45</span>
+                            </div>
+                            <p class="text-caption text-on-surface-variant line-clamp-2">經典大甲口味，Q彈外皮包裹鮮美肉餡。</p>
+                            <div class="mt-md flex gap-2">
+                                <span
+                                    class="bg-surface-container-high px-2 py-0.5 rounded text-[10px] font-bold text-secondary">推薦必吃</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Menu Item 2 -->
+                    <div
+                        class="bg-surface rounded-xl border border-outline-variant/30 overflow-hidden shadow-sm hover:shadow-md transition-shadow group">
+                        <div class="h-48 overflow-hidden">
+                            <img alt="菜頭排骨湯"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                data-alt="Traditional Taiwanese pork rib soup with radish in a vintage patterned bowl"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEkPwXpRYeu7u2rLzKOnvg8gMaH_oz9PwU9bh6QoT-OtkDzt0_8LO7cvra1D8pgsnnVCZeCA0PPs0WFsf6jvmL8Sd1-31g40NOrzChLXUGFDCQTWPYkN3DTtBEJ88ZHGXqdKrRUvZ-ekZanyq7mc3BEEDO1-3Kbo-mjz3EezD5mzj5wrdpuu0r7CHxhnMdGrfrpa1ndvQCGrH-MhgXXPWOuuGmF1GKNdcWiNIop2f_GMa-FyIjsXClQwDGC_geVdHo9b_z_fpAW_I" />
+                        </div>
+                        <div class="p-md">
+                            <div class="flex justify-between items-start mb-xs">
+                                <h4 class="font-headline-sm text-lg">菜頭排骨湯</h4>
+                                <span class="text-primary font-bold">$40</span>
+                            </div>
+                            <p class="text-caption text-on-surface-variant line-clamp-2">嚴選在地鮮甜蘿蔔，與嫩口排骨細火熬煮。</p>
+                        </div>
+                    </div>
+                    <!-- Menu Item 3 -->
+                    <div
+                        class="bg-surface rounded-xl border border-outline-variant/30 overflow-hidden shadow-sm hover:shadow-md transition-shadow group">
+                        <div class="h-48 overflow-hidden">
+                            <img alt="乾冬粉"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                data-alt="Stir-fried glass noodles with minced pork and scallions in a small bowl"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4E5GcKq7biT1lbpJi3srlVq9BV81pRgW3e6_fsO6WQGbrdikVr5ybyuYOEZdQzIaE_x3zB72CeTKyKXAy63tJXsy8KZw0phJDmvVVd6p1peYcT6nsyVhm5UjJK2sNPprwSGXKs_gY9OpXuyFoXYmCfLo8spk6q5ua2kuNEtOyhZMB2rvi2xMO6Z_vHwjq1gXWHg1GIZtAwmq_S2JLvVTi8bVauE9dqsd2Jg56QyTiFzOyVrIbQyfrhsYQAffeyFi_4H_yUNbVKsA" />
+                        </div>
+                        <div class="p-md">
+                            <div class="flex justify-between items-start mb-xs">
+                                <h4 class="font-headline-sm text-lg">乾冬粉</h4>
+                                <span class="text-primary font-bold">$35</span>
+                            </div>
+                            <p class="text-caption text-on-surface-variant line-clamp-2">Q彈冬粉淋上特製肉燥與新鮮香料。</p>
+                        </div>
+                    </div>
+                    <!-- Menu Item 4 -->
+                    <div
+                        class="bg-surface rounded-xl border border-outline-variant/30 overflow-hidden shadow-sm hover:shadow-md transition-shadow group">
+                        <div class="h-48 overflow-hidden">
+                            <img alt="綜合滷味"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                data-alt="Side dish of braised dried tofu and seaweed with a drizzle of sesame oil"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKjE7Cs0DXdyfyEHTrib2QEYKNEaFkFWLj9C-vcBnZefv44N0Kzfbydj3gWKt_IQFdj1hi-sNLb27w09xj0_FgqddENp6pwQBuZs8H1dWHe9vsgg_uK7aCG0Uc-KUL5Fgk3_hQL70kFzAkrfZuJJ5OwNt5R6G2H_Xw_XLtEKXhILfToYxAW_nulnLMaiU2azCZbWk6H0m-pFAF9fp3w_s3AUZ-gWkCW5J3PTeTdt7yC_GMMPb6GEn6MXWUvSVtn8JeNdmNWQT5ajM" />
+                        </div>
+                        <div class="p-md">
+                            <div class="flex justify-between items-start mb-xs">
+                                <h4 class="font-headline-sm text-lg">綜合滷味拼盤</h4>
+                                <span class="text-primary font-bold">$50</span>
+                            </div>
+                            <p class="text-caption text-on-surface-variant line-clamp-2">包含滷豆乾、海帶、滷蛋等豐富配菜。</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Traditional "Checklist" Style Menu Footer -->
+                <div
+                    class="mt-xl max-w-2xl mx-auto border-2 border-dashed border-outline p-lg rounded-xl bg-surface-container">
+                    <h3 class="font-headline-sm text-center mb-md">傳統點單紙</h3>
+                    <div class="space-y-sm">
+                        <div class="flex justify-between border-b border-outline-variant border-dotted pb-xs">
+                            <span class="font-body-md">肉丸</span>
+                            <span class="font-label-md">數量: ____</span>
+                        </div>
+                        <div class="flex justify-between border-b border-outline-variant border-dotted pb-xs">
+                            <span class="font-body-md">排骨酥湯</span>
+                            <span class="font-label-md">數量: ____</span>
+                        </div>
+                        <div class="flex justify-between border-b border-outline-variant border-dotted pb-xs">
+                            <span class="font-body-md">乾冬粉</span>
+                            <span class="font-label-md">數量: ____</span>
+                        </div>
+                    </div>
+                    <p class="text-caption text-center mt-md italic text-on-surface-variant">* 用餐前請先至櫃檯結帳，謝謝！</p>
+                </div>
+            </div>
+        </section>
+        <!-- Map & Location -->
+        <section class="py-xl bg-surface-container-high" id="location">
+            <div class="container mx-auto px-margin">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-xl items-center">
+                    <div class="order-2 lg:order-1 h-[450px] rounded-2xl overflow-hidden shadow-xl group">
+                        <a href="https://www.google.com/maps/search/?api=1&query=大甲嘉家樂肉丸" target="_blank"
+                            class="block w-full h-full">
+                            <img alt="位置地圖"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 cursor-pointer"
+                                data-alt="Stylized map showing Dajia Zhenlan Temple area with a prominent marker for Jia Jia Le Meatballs"
+                                data-location="Dajia, Taichung"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpnb7U2kEsD38LAqEEPtQV6hOriXzcPoIhB1C44OdCW2kOm8gMJTf2Hp2dAk9ZV-jRjRBToE6nK4aEWbqjyWyXNnkGx4eNee7YzIjQ3fwoD8-0xD-OBpkE8SmZWQhyZnwksmnpmpirBty44gbMhM3uUBbZFMwMYnXSLTtfk21d10x02G3x-K0B7ewwNQrbQ8HuSD-Et4SNd5TUFxDtBV43e3dnYnez0GPmgfV-Z8XlQZKeJ68IITgFu17kWJU3bEBzEa7WZpevO8g" />
+                        </a>
+                    </div>
+                    <div class="order-1 lg:order-2 space-y-md">
+                        <h2 class="font-headline-md text-headline-md text-primary">店鋪資訊</h2>
+                        <p class="font-body-lg text-body-lg text-on-surface-variant">
+                            我們位於大甲中心地帶，距離歷史悠久的<strong>大甲鎮瀾宮</strong>步行僅需 3 分鐘，是香客與旅人品嚐在地美食的首選。
+                        </p>
+                        <div class="space-y-sm">
+                            <div class="flex items-start gap-4">
+                                <div class="bg-primary-container p-2 rounded-lg text-on-primary-container">
+                                    <span class="material-symbols-outlined">location_on</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-label-md">地址</h4>
+                                    <p class="text-body-md">台中市大甲區蔣公路 166 號</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div class="bg-primary-container p-2 rounded-lg text-on-primary-container">
+                                    <span class="material-symbols-outlined">directions_walk</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-label-md">導引資訊</h4>
+                                    <p class="text-body-md">從大甲鎮瀾宮正門沿蔣公路向南步行約 250 公尺，我們就在右手邊紅色招牌處。</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div class="bg-primary-container p-2 rounded-lg text-on-primary-container">
+                                    <span class="material-symbols-outlined">schedule</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-label-md">營業時間</h4>
+                                    <p class="text-body-md">營業時間：09:30 AM – 08:00 PM</p>
+                                    <p class="text-caption text-error font-bold">(週三公休)</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="pt-md">
+                            <a href="https://www.google.com/maps/search/?api=1&query=大甲嘉家樂肉丸" target="_blank"
+                                class="inline-block text-center bg-primary text-on-primary px-8 py-4 rounded-xl font-label-md shadow-md w-full sm:w-auto hover:bg-primary-container transition-colors">
+                                開啟 Google 地圖導覽
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer Shell -->
+    <footer class="w-full py-12 mt-auto bg-stone-100 dark:bg-stone-900 border-t border-stone-200 dark:border-stone-800">
+        <div class="flex flex-col items-center justify-center space-y-6 px-4 text-center max-w-7xl mx-auto">
+            <div class="text-xl font-bold font-serif text-stone-800 dark:text-stone-200">大甲嘉家樂肉丸</div>
+            <div class="flex flex-wrap justify-center gap-8 font-serif text-stone-700 dark:text-stone-300">
+                <a class="text-stone-500 hover:underline hover:text-[#B33A27] transition-all" href="#">隱私權政策</a>
+                <a class="text-stone-500 hover:underline hover:text-[#B33A27] transition-all" href="#">聯絡我們</a>
+                <a class="text-stone-500 hover:underline hover:text-[#B33A27] transition-all" href="#">品牌故事</a>
+            </div>
+            <div class="text-stone-500 font-serif max-w-md">
+                <p class="mb-2">電話: (04) 2688-2620</p>
+                <p>版權所有 © 2024 大甲嘉家樂肉丸。傳承 1970 年至今的在地好味道。</p>
+            </div>
+            <div class="flex gap-4">
+                <a class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors"
+                    href="#">
+                    <span class="material-symbols-outlined">share</span>
+                </a>
+                <a class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors"
+                    href="#">
+                    <span class="material-symbols-outlined">thumb_up</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+    <!-- FAB Shell - Only for primary action -->
+    <button
+        class="fixed bottom-8 right-8 bg-primary text-on-primary w-16 h-16 rounded-full shadow-2xl flex items-center justify-center z-40 hover:scale-105 active:scale-95 transition-transform">
+        <span class="material-symbols-outlined text-3xl">shopping_basket</span>
+    </button>
+</body>
+
+</html>
